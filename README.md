@@ -69,7 +69,15 @@ pulling alone doesn't update the installed skills.
 - [`handoff`](skills/handoff/) — Package the context another agent needs to pick up the work.
 - [`retro`](skills/retro/) — Review a coding session and suggest what to improve for the next run.
 - [`tdd`](skills/tdd/) — Build and fix software in test-first, red–green–refactor loops.
+- [`to-tickets`](skills/to-tickets/) — Turn a plan into small, buildable tickets with explicit dependencies.
+- [`wayfinder`](skills/wayfinder/) — Map a large effort as decision tickets and work through them one at a time.
 - [`writing-for-agents`](skills/writing-for-agents/) — Write skills and instructions that agents can follow reliably.
+
+Before using `to-tickets`, configure the target project’s tracker and triage
+labels with Matt’s [setup skill](https://github.com/mattpocock/skills/blob/main/docs/engineering/setup-matt-pocock-skills.md).
+`wayfinder` uses that tracker setup too, but falls back to local Markdown
+if none is configured. For its research and prototype ticket types, install
+the corresponding `research` and `prototype` skills from Matt’s repo.
 
 ### [Lauren Tan’s pstack plugin](https://github.com/cursor/plugins/tree/main/pstack)
 
