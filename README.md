@@ -43,5 +43,6 @@ Add `--global` to make an installed skill available across projects.
 
 - [`unslop`](skills/unslop/) — Edit prose to remove AI-writing tells without changing the meaning.
 
-For a copied skill, its `SKILL.md` links to the exact upstream revision and
-licence.
+My skills are [MIT-licensed](LICENSE). For a copied skill, its `SKILL.md`
+links to the exact upstream file and licence. The original licence and notices
+stay with each copied skill.

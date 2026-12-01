@@ -1,6 +1,8 @@
 ---
 name: forking
 description: "Use when forking or cloning Git repositories, or managing existing Git repository clones."
+author: Jacob Tomlinson
+license: MIT
 ---
 
 # Forking

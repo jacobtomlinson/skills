@@ -1,6 +1,8 @@
 ---
 name: issue-writer
 description: Draft and revise concise, human-focused GitHub issues for pytest-kind-ng. Use when asked to write, rewrite, review, or prepare a bug report, enhancement request, maintenance issue, or follow-up issue for this repository, including turning code-review findings into issues.
+author: Jacob Tomlinson
+license: MIT
 ---
 
 # Issue Writer

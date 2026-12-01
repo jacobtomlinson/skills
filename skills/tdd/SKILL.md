@@ -1,12 +1,10 @@
 ---
 name: tdd
 description: Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions "red-green-refactor", or wants integration tests.
+author: Matt Pocock
+upstream: https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/tdd/SKILL.md
 license: MIT
-metadata:
-  author: "Matt Pocock"
-  upstream: "https://github.com/mattpocock/skills/tree/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/tdd"
-  upstream-license: "https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/LICENSE"
-  upstream-commit: "fe3b143d813e0d9f0b22531e4e4c5f239745d643"
+license-url: https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/LICENSE
 ---
 
 # Test-Driven Development

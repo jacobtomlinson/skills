@@ -2,12 +2,10 @@
 name: unslop
 description: Cut AI tells from any writing.
 disable-model-invocation: true
+author: Lauren Tan
+upstream: https://github.com/cursor/plugins/blob/43fc4fd50d73f4f32cca95cf8563a4c7b24b80c9/pstack/skills/unslop/SKILL.md
 license: MIT
-metadata:
-  author: "Lauren Tan"
-  upstream: "https://github.com/cursor/plugins/tree/43fc4fd50d73f4f32cca95cf8563a4c7b24b80c9/pstack/skills/unslop"
-  upstream-license: "https://github.com/cursor/plugins/blob/43fc4fd50d73f4f32cca95cf8563a4c7b24b80c9/pstack/LICENSE"
-  upstream-commit: "43fc4fd50d73f4f32cca95cf8563a4c7b24b80c9"
+license-url: https://github.com/cursor/plugins/blob/43fc4fd50d73f4f32cca95cf8563a4c7b24b80c9/pstack/LICENSE
 ---
 
 # Unslop

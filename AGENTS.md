@@ -8,9 +8,12 @@ installation instructions there.
   `description` that says when to use it. Add it to the README catalogue.
 - **Import or update:** Copy the complete skill directory from a specific upstream
   commit. Check that the licence permits redistribution and keep the licence and
-  notices with the skill. Set `license` and record `author`, `upstream`,
-  `upstream-license`, and the full `upstream-commit` under `metadata`. Use
-  commit-pinned links. Review dependencies and preserve intentional local edits.
+  notices with the skill. Use flat front matter: `author`, `upstream` (a link to
+  the exact upstream `SKILL.md` at its full commit SHA), `license` (an SPDX
+  identifier), and `license-url` (the upstream licence at the same commit).
+  Review dependencies and preserve intentional local edits.
+- **Original skills:** Set `author: Jacob Tomlinson` and `license: MIT`. The
+  root [LICENSE](LICENSE) applies; omit the upstream fields.
 - **Remove or rename:** Update the README and any skills that reference the old
   name. Flag the change so consumers can remove stale installations.
 - **Reference:** Use the stable front-matter name when invoking another skill and

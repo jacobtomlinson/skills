@@ -1,12 +1,10 @@
 ---
 name: domain-modeling
 description: Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR.
+author: Matt Pocock
+upstream: https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/domain-modeling/SKILL.md
 license: MIT
-metadata:
-  author: "Matt Pocock"
-  upstream: "https://github.com/mattpocock/skills/tree/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/domain-modeling"
-  upstream-license: "https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/LICENSE"
-  upstream-commit: "fe3b143d813e0d9f0b22531e4e4c5f239745d643"
+license-url: https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/LICENSE
 ---
 
 # Domain Modeling
