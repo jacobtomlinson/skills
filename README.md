@@ -21,8 +21,15 @@ Add `--global` to make an installed skill available across projects.
 
 ## Skills
 
-- `forking` — Fork and clone GitHub repositories using the preferred GitHub Flow.
-- `issue-writer` — Draft and revise concise, human-focused GitHub issues.
+- [`domain-modeling`](skills/domain-modeling/) — Sharpen domain terminology and record decisions in a glossary and ADRs.
+- [`forking`](skills/forking/) — Fork and clone GitHub repositories using the preferred GitHub Flow.
+- [`grill-with-docs`](skills/grill-with-docs/) — Stress-test a design and capture the decisions. Install it alongside `grilling` and `domain-modeling`.
+- [`grilling`](skills/grilling/) — Work through the decisions in a plan or design.
+- [`handoff`](skills/handoff/) — Package the context another agent needs to pick up the work.
+- [`issue-writer`](skills/issue-writer/) — Draft and revise concise, human-focused GitHub issues.
+- [`tdd`](skills/tdd/) — Build and fix software in test-first, red–green–refactor loops.
+- [`unslop`](skills/unslop/) — Edit prose to remove AI-writing tells without changing the meaning.
+- [`writing-for-agents`](skills/writing-for-agents/) — Write skills and instructions that agents can follow reliably.
 
 Each skill lives in `skills/<skill-name>/` and contains a `SKILL.md` file with
 the required `name` and `description` frontmatter.
