@@ -7,21 +7,52 @@ of what I like to use, not an exhaustive list or a claim that I wrote them all.
 Use it as inspiration for your own collection. If a skill catches your eye,
 browse its original repository for more from the author.
 
-## Install
+## Install and update
 
-List the skills available in this repository:
+Use the [Vercel skills CLI](https://github.com/vercel-labs/skills) via
+`npx skills` to install these skills. Let the CLI handle the agent directories
+and symlinks rather than copying files or linking them by hand. You'll need
+Git and Node.js 22.20 or later for the checkout workflow below.
 
-```bash
-npx skills add jacobtomlinson/skills --list
+### Install the collection on a new machine
+
+Reuse your local checkout if you already have one. Otherwise, clone this repo
+somewhere you want to keep it:
+
+```sh
+git clone https://github.com/jacobtomlinson/skills.git
+cd skills
 ```
 
-Install a specific skill:
+From the checkout root, preview the collection and install it globally:
 
-```bash
-npx skills add jacobtomlinson/skills --skill issue-writer
+```sh
+npx skills add . --list
+npx skills add . --global --agent codex claude-code openclaw --skill '*'
+npx skills list --global
 ```
 
-Add `--global` to make an installed skill available across projects.
+Keep only the agents you use in `--agent`. Review any existing skills with
+the same names before confirming the install. If an agent was already running,
+start a fresh session before checking that it sees the new skills.
+
+### Install just a few skills
+
+You can install directly from GitHub if you don't want a checkout. For
+example, install `retro` and the `writing-for-agents` skill it calls:
+
+```sh
+npx skills add jacobtomlinson/skills --global --agent codex --skill retro writing-for-agents
+```
+
+Omit `--global` to install into the current project instead.
+
+### Update an install made from a checkout
+
+Run `git pull --ff-only` from the checkout, then rerun the same
+`npx skills add .` command with your original scope, agents, and skill names.
+The CLI links agents to its shared installed copy, not to the Git checkout;
+pulling alone doesn't update the installed skills.
 
 ## Skills by source
 
