@@ -58,6 +58,7 @@ pulling alone doesn't update the installed skills.
 
 ### My skills
 
+- [`brain-dump-blog-post`](skills/brain-dump-blog-post/) — Write a blog post by talking it through, then assemble it from your own words.
 - [`forking`](skills/forking/) — Fork and clone GitHub repositories using the preferred GitHub Flow.
 - [`issue-writer`](skills/issue-writer/) — Draft and revise concise, human-focused GitHub issues.
 
