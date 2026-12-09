@@ -66,7 +66,7 @@ pulling alone doesn't update the installed skills.
 - [`domain-modeling`](skills/domain-modeling/) — Sharpen domain terminology and record decisions in a glossary and ADRs.
 - [`grill-with-docs`](skills/grill-with-docs/) — Stress-test a design and capture the decisions. Install it alongside `grilling` and `domain-modeling`.
 - [`grilling`](skills/grilling/) — Work through the decisions in a plan or design.
-- [`handoff`](skills/handoff/) — Package the context another agent needs to pick up the work.
+- [`handoff`](skills/handoff/) — Write a copy-paste prompt that hands the current work to a fresh agent session.
 - [`retro`](skills/retro/) — Review a coding session and suggest what to improve for the next run.
 - [`tdd`](skills/tdd/) — Build and fix software in test-first, red–green–refactor loops.
 - [`to-tickets`](skills/to-tickets/) — Turn a plan into small, buildable tickets with explicit dependencies.
