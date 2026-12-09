@@ -100,11 +100,3 @@ Report:
 - No path leaks. Rewrite any path as a symbol, module, command, URL or search term.
 - A fresh agent can carry on in the right mode without inventing authority or
   losing authority it already has.
-
-## Credits
-
-Based on Matt Pocock's `handoff` skill
-(https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/productivity/handoff/SKILL.md,
-MIT, see `LICENSE`), merged with the `handoff` skill from OpenClaw's agent skills
-(https://github.com/openclaw/agent-skills/blob/69a4ac55b1edb3414b00cdab75d26bcef6b2340e/skills/handoff/SKILL.md,
-MIT, see `LICENSE.openclaw`).
